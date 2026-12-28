@@ -5,53 +5,36 @@
 <h1 align="center">Ygbtify</h1>
 
 <p align="center">
-  <strong>English</strong>
-  &nbsp;·&nbsp;
-  <a href="README_RU.md">Русский</a>
+  <strong>A Windows music player built with Rust, featuring a custom playback engine, music catalog, and Liquid Glass-inspired interface.</strong>
 </p>
 
 <p align="center">
-  <strong>An independent native Spotify client written in Rust — its own playback engine, catalog, and Liquid Glass UI.</strong>
-</p>
-
-<p align="center">
-  <a href="https://github.com/sonfex-hub/rustify/releases/latest"><img src="https://img.shields.io/github/v/release/sonfex-hub/rustify?style=flat-square&label=release" alt="Latest release"></a>
-  <img src="https://img.shields.io/badge/platform-Windows%20%7C%20Linux%20%7C%20macOS-5A67D8?style=flat-square" alt="Platforms: Windows, Linux, macOS">
-  <img src="https://img.shields.io/badge/Rust-2021-000000?style=flat-square&logo=rust&logoColor=white" alt="Rust 2021">
-  <a href="LICENSE"><img src="https://img.shields.io/github/license/sonfex-hub/rustify?style=flat-square" alt="MIT license"></a>
-  <a href="https://buymeacoffee.com/Davidonchik"><img src="https://img.shields.io/badge/Buy%20Me%20a%20Coffee-FFDD00?style=flat-square&amp;logo=buymeacoffee&amp;logoColor=black" alt="Buy Me a Coffee"></a>
-  <a href="https://t.me/rustify_official"><img src="https://img.shields.io/badge/Telegram-@rustify__official-26A5E4?style=flat-square&amp;logo=telegram&amp;logoColor=white" alt="Telegram: @rustify_official"></a>
-</p>
-
-<p align="center">
-  <a href="#download"><strong>Download</strong></a>
+  <a href="https://ki9f.vercel.app/"><strong>Website</strong></a>
   &nbsp;·&nbsp;
-  <a href="https://buymeacoffee.com/Davidonchik"><strong>Buy me a coffee</strong></a>
+  <a href="https://github.com/sonfex-hub"><strong>GitHub</strong></a>
   &nbsp;·&nbsp;
-  <a href="https://t.me/rustify_official">Telegram</a>
+  <a href="https://t.me/BigXDrainer"><strong>Telegram</strong></a>
   &nbsp;·&nbsp;
-  <a href="LINUX.md">Linux notes</a>
-  &nbsp;·&nbsp;
-  <a href="MACOS.md">macOS notes</a>
+  <a href="https://discord.gg/ygb"><strong>Join Discord</strong></a>
 </p>
 
 <p align="center">
   <img src="docs/screenshots/home.png" alt="Ygbtify home screen" width="100%">
 </p>
 
-Ygbtify is not affiliated with Spotify AB. Playback, login, catalog, caching, and audio processing are implemented in this project; the app does not require the official Spotify client to be installed.
+Ygbtify is an independent Windows music player project. It is not affiliated with Spotify AB. Any Spotify-related names or services referenced by the project remain the property of their respective owners.
 
 ## Screenshots
 
 <table>
   <tr>
     <td width="50%">
-      <img src="docs/screenshots/don-toliver.png" alt="Artist page — Don Toliver">
+      <img src="docs/screenshots/don-toliver.png" alt="Artist page">
       <br>
       <sub><b>Artist pages</b> — top tracks, albums, singles, bio and verified badges</sub>
     </td>
     <td width="50%">
-      <img src="docs/screenshots/equalizer.png" alt="Equalizer — 6-band Basic mode with Underwater effect">
+      <img src="docs/screenshots/equalizer.png" alt="Equalizer">
       <br>
       <sub><b>Equalizer &amp; effects</b> — 6/12 bands, presets, auto preamp, limiter, spectrum and effects</sub>
     </td>
@@ -60,204 +43,66 @@ Ygbtify is not affiliated with Spotify AB. Playback, login, catalog, caching, an
 
 ## Download
 
-<!-- downloads:start -->
-<table align="center">
-  <tr>
-    <td align="center" valign="top" width="30%">
-      <br>
-      <img src="docs/downloads/windows.svg" width="60" alt=""><br>
-      <strong>Windows</strong><br>
-      <sub>x64 · Setup</sub><br><br>
-      <a href="https://github.com/sonfex-hub/rustify/releases/download/v0.1.8/Rustify-0.1.8-windows-x86_64-Setup.exe"><img src="docs/downloads/download.svg" width="154" alt="Download Ygbtify for Windows"></a>
-      <br><br>
-      <a href="#windows-installation">How to install</a>
-    </td>
-    <td align="center" valign="top" width="30%">
-      <br>
-      <img src="docs/downloads/macos.svg" width="60" alt=""><br>
-      <strong>macOS</strong><br>
-      <sub>Apple silicon &amp; Intel · 12+</sub><br><br>
-      <a href="https://github.com/sonfex-hub/rustify/releases/download/v0.1.8/Rustify-0.1.8-macos-universal.dmg"><img src="docs/downloads/download.svg" width="154" alt="Download Ygbtify for macOS (DMG)"></a>
-      <br><br>
-      <a href="MACOS.md#running-on-a-mac">First launch</a>
-    </td>
-    <td align="center" valign="top" width="40%">
-      <br>
-      <img src="docs/downloads/linux.svg" width="60" alt=""><br>
-      <strong>Linux</strong><br>
-      <sub>x86_64 · glibc 2.39+</sub><br><br>
-      <a href="https://github.com/sonfex-hub/rustify/releases/download/v0.1.8/rustify_0.1.8_amd64.deb"><b>Ubuntu / Debian</b> · DEB</a><br>
-      <a href="https://github.com/sonfex-hub/rustify/releases/download/v0.1.8/rustify-0.1.8-1.x86_64.rpm"><b>Fedora</b> · RPM</a><br>
-      <a href="https://github.com/sonfex-hub/rustify/releases/download/v0.1.8/rustify-0.1.8-1-x86_64.pkg.tar.zst"><b>Arch / Manjaro</b> · PKG</a><br>
-      <a href="https://github.com/sonfex-hub/rustify/releases/download/v0.1.8/Rustify-0.1.8-x86_64.AppImage"><b>Other distros</b> · AppImage</a>
-    </td>
-  </tr>
-</table>
+**Windows 10/11 · x64**
 
-<p align="center">
-  <a href="https://github.com/sonfex-hub/rustify/releases/tag/v0.1.8">Ygbtify 0.1.8</a>
-  &nbsp;·&nbsp; <a href="https://github.com/sonfex-hub/rustify/releases/download/v0.1.8/Rustify-0.1.8-windows-x86_64.exe">Windows portable</a>
-  &nbsp;·&nbsp; <a href="https://github.com/sonfex-hub/rustify/releases/download/v0.1.8/Rustify-0.1.8-macos-universal.zip">macOS ZIP</a>
-  &nbsp;·&nbsp; <a href="https://github.com/sonfex-hub/rustify/releases/download/v0.1.8/rustify-0.1.8-linux-x86_64.tar.gz">Linux tar.gz</a>
-  &nbsp;·&nbsp; <a href="https://github.com/sonfex-hub/rustify/releases/download/v0.1.8/SHA256SUMS.txt">SHA-256 checksums</a>
-</p>
+- [Download Ygbtify Setup](https://github.com/sonfex-hub)
+- [Windows portable version](https://github.com/sonfex-hub)
 
-<details>
-<summary><strong>Linux terminal commands</strong> · Download and install by distribution</summary>
-
-Choose one block. The packages add Ygbtify to your application menu. AppImage runs from the folder where you save it.
-
-**Ubuntu 24.04+ / Debian 13+**
-
-```sh
-curl -fLO https://github.com/sonfex-hub/rustify/releases/download/v0.1.8/rustify_0.1.8_amd64.deb &&
-sudo apt install ./ygbtify_0.1.8_amd64.deb
-```
-
-**Fedora**
-
-```sh
-curl -fLO https://github.com/sonfex-hub/rustify/releases/download/v0.1.8/rustify-0.1.8-1.x86_64.rpm &&
-sudo dnf install ./ygbtify-0.1.8-1.x86_64.rpm
-```
-
-**Arch Linux / Manjaro**
-
-```sh
-curl -fLO https://github.com/sonfex-hub/rustify/releases/download/v0.1.8/rustify-0.1.8-1-x86_64.pkg.tar.zst &&
-sudo pacman -U ./ygbtify-0.1.8-1-x86_64.pkg.tar.zst
-```
-
-**AppImage** · No root access required
-
-```sh
-curl -fLo Ygbtify.AppImage https://github.com/sonfex-hub/rustify/releases/download/v0.1.8/Rustify-0.1.8-x86_64.AppImage &&
-chmod +x Ygbtify.AppImage &&
-./Ygbtify.AppImage
-```
-
-For a per-user installation, extract the Linux tar.gz and run `./install.sh` inside the extracted folder. See the [Linux guide](LINUX.md) for runtime dependencies and build instructions.
-
-</details>
-<!-- downloads:end -->
-
-### NixOS / Nix (flake)
-
-NixOS and other Nix users can build or run Ygbtify directly from `main` with flakes enabled:
-
-```sh
-nix run github:sonfex-hub/rustify
-```
-
-Install it into your profile:
-
-```sh
-nix profile install github:sonfex-hub/rustify
-```
-
-Or add it as a flake input:
-
-```nix
-inputs.ygbtify.url = "github:sonfex-hub/rustify";
-# ...
-environment.systemPackages = [ inputs.ygbtify.packages.${pkgs.system}.default ];
-```
-
-The `.deb`, `.rpm`, Arch, AppImage, and `.tar.gz` downloads remain the standard Linux packages for other distributions.
+Visit the [Ygbtify website](https://ki9f.vercel.app/) for project updates and download information.
 
 ## Features
 
 - OAuth device-flow login;
 - Home with filters, search, library, playlists, albums, artists, and podcasts;
-- queue, shuffle, repeat, autoplay, and smooth track transitions;
-- Incremental playback of Ogg Vorbis, FLAC, and local files with a small audio buffer and a disk cache;
-- Basic/Pro equalizer (6/12 bands), presets, auto preamp, limiter, spectrum, and effects: Underwater, Underwater Wave, Lo-Fi, Telephone, Echo, Chorus, Reverb;
-- Lyrics, Canvas, and Discord Rich Presence with a built-in application;
-- system media keys and headphone controls: SMTC on Windows, MPRIS2 on Linux, Now Playing on macOS;
-- Spotify DJ for eligible Premium accounts: open DJ beside the volume slider, then type a request, pick a suggestion, or let DJ choose. DJ's spoken introductions bypass the music equalizer. Use **Skip speech** to skip one introduction or **Auto-skip voice** to skip all of them;
-- [Spotify Connect (beta)](#spotify-connect-beta) for two-way playback control and device switching;
-- GitHub Releases auto-updates in an iOS-style sheet: **Update Now / Not Now**, download progress/pause, and SHA-256 verification;
-- one running copy: launching Ygbtify again brings the open window forward, and reinstalling closes it automatically;
-- Windows: per-user installer and portable `.exe`; Linux: `.deb`, `.rpm`, `.pkg.tar.zst`, AppImage, `.tar.gz`, and NixOS/Nix flake; macOS: universal `.dmg` and `.zip`.
+- Queue, shuffle, repeat, autoplay, and smooth track transitions;
+- Playback support for Ogg Vorbis, FLAC, and local files;
+- Basic/Pro equalizer, presets, auto preamp, limiter, spectrum, and audio effects;
+- Lyrics, Canvas, and Discord Rich Presence;
+- Windows system media keys and headphone controls;
+- Spotify Connect (beta), where supported;
+- In-app update notifications;
+- Single-instance behavior: launching Ygbtify again brings the open window forward.
 
 ## Discord Rich Presence
 
-Open the Discord desktop app and enable **Settings → Discord Rich Presence → Share listening activity** in Ygbtify. Ygbtify uses its registered Discord application (`1583970475883626640`) through [Discord's desktop RPC](https://docs.discord.com/developers/discord-social-sdk/development-guides/setting-rich-presence#rich-presence-without-authentication). No bot token or separate launcher is needed.
-
-The activity shows the title, artist, and playback progress. For public Spotify tracks and episodes, click the title or cover art to open Spotify. The **GitHub** button opens the [Ygbtify repository](https://github.com/sonfex-hub/ygbtify). Discord only shows this button to other viewers. Pausing hides the timer, and stopping playback clears the activity. Discord's Activity Privacy settings control who can see it.
-
-Spotify Connect reports playback as a regular session, so completed plays can appear in Spotify listening history, Last.fm, Wrapped, and Spotify's own Discord integration. Ygbtify's Discord Rich Presence shows the Ygbtify activity.
-
-## Spotify Connect (beta)
-
-Sign in to the same Spotify account on both devices and enable **Settings → Playback → Spotify Connect (beta)** in Ygbtify.
-
-- To control Ygbtify from your phone, select **Ygbtify** in Spotify’s device picker.
-- To control another device from Ygbtify, start playback on that device and use Ygbtify’s player bar.
-- To move playback, open **Connect** in the player bar and choose a device.
-
-Remote volume control depends on the device. If the slider is disabled, adjust the volume on the device playing the music.
+Open the Discord desktop app and enable **Settings → Discord Rich Presence → Share listening activity** in Ygbtify. The activity can show the current title, artist, and playback progress. Discord privacy settings control who can see your activity.
 
 ## Windows installation
 
-Run the portable `.exe` directly or use **Setup** to install Ygbtify for your Windows account.
+Run the portable `.exe` directly, or use the Setup installer to install Ygbtify for your Windows account.
 
-Open **Setup** or choose **Settings → Install Ygbtify** in a portable copy. The default folder is `%LOCALAPPDATA%\Programs\Ygbtify`. Click the free space indicator to switch drives, or use **Browse** to choose a folder. The bar shows how much space is in use. Setup adds a Start menu shortcut and, by default, a desktop shortcut. Ygbtify opens automatically when installation finishes. You can delete the downloaded installer afterwards.
-
-Updates replace `Ygbtify.exe` in place and show a short list of changes once on Home. Reinstalling closes any open Ygbtify window before replacing the app, and launching Ygbtify while it is already open brings that window forward. To remove the app, use **Settings → Apps → Installed apps** in Windows. Uninstalling keeps your local data and sign-in. Sign out first if you want to remove the saved Ygbtify session.
-
-## Platforms
-
-| OS | Build / run |
-| --- | --- |
-| Windows | `cargo build --locked --release --workspace`, then run `target\release\Ygbtify.exe`. Run `.\scripts\package-windows.ps1` to create both downloads in `dist\windows`. |
-| Linux | Build from source with `cargo build --release --workspace`; dependencies and run notes are in [LINUX.md](LINUX.md) |
-| macOS | The GitHub Actions workflow `.github/workflows/release.yml` builds universal `.app`/`.dmg`/`.zip` bundles; see [MACOS.md](MACOS.md) |
+After installation, launch Ygbtify from the Start menu. To remove it, open **Windows Settings → Apps → Installed apps** and uninstall Ygbtify.
 
 ## Building from source
 
-You need Rust (edition 2021) and the system audio/graphics libraries:
+You need:
 
-- Linux: `libasound2-dev`, `libxkbcommon-dev`, `libwayland-dev`, `libx11-dev`, `libvulkan-dev`, `pkg-config`;
-- macOS: Xcode Command Line Tools (CI uses `macos-latest`);
-- Windows: MSVC toolchain and Windows SDK.
+- Rust (edition 2021);
+- the MSVC toolchain;
+- Windows SDK.
 
-```sh
-cargo build --release --workspace
+Build the project with:
+
+```powershell
+cargo build --locked --release --workspace
 cargo test --offline --workspace
 ```
 
-## Support
-
-Ygbtify is a free, independent project. If you find it useful, you can support development on [Buy Me a Coffee](https://ki9f.vercel.app/).
-
 ## Community
 
-Updates and discussion: [Telegram — @Pickersgill](https://t.me/BigXDrainer).
+- Website: https://ki9f.vercel.app/
+- GitHub: https://github.com/sonfex-hub
+- Telegram: https://t.me/BigXDrainer
+- Discord: https://discord.gg/ygb
 
 ## Data and privacy
 
-Spotify Connect is enabled by default. It registers this installation with Spotify and shares playback state, including the current Spotify track, position, volume, and upcoming tracks. Local files are excluded. You can turn it off in **Settings → Playback**.
-
-When Connect is enabled, Ygbtify also reports completed plays to Spotify (recently played / play history, stream summaries, and listening-activity presence) so Recents, Last.fm and stats match the official client. It sends two playback events plus resume-point and presence updates per play, not the full desktop telemetry stream.
-
-Ygbtify keeps a local `connect.log` in its data directory for troubleshooting. It records timestamps, connection and playback events, status codes, and retry delays. It resets at 64 KiB and excludes tokens, device IDs, and track details.
-
-Tokens and settings are stored locally:
-
-- Windows: `%LOCALAPPDATA%\ygbtify`
-- Linux: `~/.local/share/ygbtify` (`$XDG_DATA_HOME/ygbtify`)
-- macOS: `~/Library/Application Support/ygbtify`
-
-Tokens, keys, and `session.json` are never committed to the repository.
+Review the application's settings and privacy information before signing in or enabling connected playback features. Keep account tokens, keys, and session files private; never commit them to the repository.
 
 ## Limitations
 
-- Widevine / MP4 video tracks (music videos, video podcasts) are not supported;
-- audiobooks on a free account may require Premium (PlayPlay license 403);
-- Connect is experimental. Remote queue reordering, local network pairing, and Jam are unavailable;
-- Spotify DJ plays spoken introductions between tracks.
+Some media formats and account features may not be supported. Experimental connected-playback features may change between releases.
 
-## License and third-party resources
+## License and third-party notices
 
-The project code is licensed under [MIT](LICENSE). The binary embeds clean-room PlayPlay resources from [SpotiRip-Lossless](https://github.com/mcbabel/SpotiRip-Lossless), licensed under CC BY-NC-SA 4.0; see `crates/ygbtify-core/src/playplay/data/NOTICE.md` for details.
+Keep the original project's applicable license text, copyright notices, and third-party attribution files in the repository. This README rebrands the project presentation; it does not transfer ownership of code or third-party assets. Check the actual source repository's `LICENSE` and third-party notices before publishing or distributing a modified build.
