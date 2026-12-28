@@ -1,11 +1,11 @@
 <p align="center">
-  <img src="assets/ygbtify_logo.png" width="104" alt="Ygbtify logo">
+  <img src="assets/ygbtify_logo.png" width="112" alt="Ygbtify logo">
 </p>
 
 <h1 align="center">Ygbtify</h1>
 
 <p align="center">
-  <strong>A Windows music player built with Rust, featuring a custom playback engine, music catalog, and Liquid Glass-inspired interface.</strong>
+  <strong>A native Windows music player built with Rust, featuring its own playback engine, music catalog, and Liquid Glass-inspired interface.</strong>
 </p>
 
 <p align="center">
@@ -19,44 +19,49 @@
 </p>
 
 <p align="center">
+  <a href="https://github.com/sonfex-hub/YgbTify/releases/tag/YgbTify">
+    <img src="https://img.shields.io/badge/Download-Windows%20x64-5865F2?style=for-the-badge&logo=windows&logoColor=white" alt="Download for Windows">
+  </a>
+</p>
+
+<p align="center">
   <img src="docs/screenshots/home.png" alt="Ygbtify home screen" width="100%">
 </p>
 
-Ygbtify is an independent Windows music player project. It is not affiliated with Spotify AB. Any Spotify-related names or services referenced by the project remain the property of their respective owners.
+Ygbtify is an independent Windows music player. It is not affiliated with Spotify AB. Spotify and related trademarks belong to their respective owners.
 
 ## Screenshots
 
 <table>
   <tr>
     <td width="50%">
-      <img src="docs/screenshots/don-toliver.png" alt="Artist page">
-      <br>
-      <sub><b>Artist pages</b> — top tracks, albums, singles, bio and verified badges</sub>
+      <img src="docs/screenshots/don-toliver.png" alt="Ygbtify artist page">
+      <p align="center"><strong>Artist pages</strong><br><sub>Explore artists, albums, singles, and top tracks.</sub></p>
     </td>
     <td width="50%">
-      <img src="docs/screenshots/equalizer.png" alt="Equalizer">
-      <br>
-      <sub><b>Equalizer &amp; effects</b> — 6/12 bands, presets, auto preamp, limiter, spectrum and effects</sub>
+      <img src="docs/screenshots/equalizer.png" alt="Ygbtify equalizer">
+      <p align="center"><strong>Equalizer &amp; effects</strong><br><sub>Customize your listening experience with audio controls and effects.</sub></p>
     </td>
   </tr>
 </table>
 
 ## Download
 
-**Windows 10/11 · x64**
+<blockquote>
+  <h3>Ygbtify for Windows</h3>
+  <p>Windows 10/11 · 64-bit</p>
+  <p><a href="https://github.com/sonfex-hub/YgbTify/releases/tag/YgbTify"><strong>Download the latest release →</strong></a></p>
+</blockquote>
 
-- [Download Ygbtify Setup](https://github.com/sonfex-hub)
-- [Windows portable version](https://github.com/sonfex-hub)
-
-Visit the [Ygbtify website](https://ki9f.vercel.app/) for project updates and download information.
+Download the available `.exe` from the GitHub Releases page. Only download Ygbtify from the official links listed in this README.
 
 ## Features
 
 - OAuth device-flow login;
-- Home with filters, search, library, playlists, albums, artists, and podcasts;
+- Home page with filters, search, library, playlists, albums, artists, and podcasts;
 - Queue, shuffle, repeat, autoplay, and smooth track transitions;
-- Playback support for Ogg Vorbis, FLAC, and local files;
-- Basic/Pro equalizer, presets, auto preamp, limiter, spectrum, and audio effects;
+- Playback support for Ogg Vorbis, FLAC, and local audio files;
+- Equalizer, presets, auto preamp, limiter, spectrum, and audio effects;
 - Lyrics, Canvas, and Discord Rich Presence;
 - Windows system media keys and headphone controls;
 - Spotify Connect (beta), where supported;
@@ -65,44 +70,28 @@ Visit the [Ygbtify website](https://ki9f.vercel.app/) for project updates and do
 
 ## Discord Rich Presence
 
-Open the Discord desktop app and enable **Settings → Discord Rich Presence → Share listening activity** in Ygbtify. The activity can show the current title, artist, and playback progress. Discord privacy settings control who can see your activity.
+Open the Discord desktop app and enable **Share listening activity** in Ygbtify's settings. When enabled, Discord can display your current listening activity. Discord's Activity Privacy settings control who can see it.
 
-## Windows installation
+## Installation
 
-Run the portable `.exe` directly, or use the Setup installer to install Ygbtify for your Windows account.
-
-After installation, launch Ygbtify from the Start menu. To remove it, open **Windows Settings → Apps → Installed apps** and uninstall Ygbtify.
-
-## Building from source
-
-You need:
-
-- Rust (edition 2021);
-- the MSVC toolchain;
-- Windows SDK.
-
-Build the project with:
-
-```powershell
-cargo build --locked --release --workspace
-cargo test --offline --workspace
-```
+1. Open the [Ygbtify Releases page](https://github.com/sonfex-hub/YgbTify/releases/tag/YgbTify).
+2. Download the Windows `.exe` installer or portable application provided there.
+3. Run the downloaded file and follow the on-screen instructions.
+4. Launch Ygbtify and enjoy.
 
 ## Community
 
-- Website: https://ki9f.vercel.app/
-- GitHub: https://github.com/sonfex-hub
-- Telegram: https://t.me/BigXDrainer
-- Discord: https://discord.gg/ygb
+- **Website:** https://ki9f.vercel.app/
+- **GitHub:** https://github.com/sonfex-hub
+- **Telegram:** https://t.me/BigXDrainer
+- **Discord:** https://discord.gg/ygb
 
-## Data and privacy
+## Privacy
 
-Review the application's settings and privacy information before signing in or enabling connected playback features. Keep account tokens, keys, and session files private; never commit them to the repository.
+Review the application's settings before signing in or enabling connected playback features. Keep account tokens, keys, and session files private. Never share your login details with anyone.
 
-## Limitations
+## Important notices
 
-Some media formats and account features may not be supported. Experimental connected-playback features may change between releases.
+Ygbtify is an independent project and is not an official Spotify application. Spotify names, logos, and related trademarks belong to their respective owners.
 
-## License and third-party notices
-
-Keep the original project's applicable license text, copyright notices, and third-party attribution files in the repository. This README rebrands the project presentation; it does not transfer ownership of code or third-party assets. Check the actual source repository's `LICENSE` and third-party notices before publishing or distributing a modified build.
+Retain all applicable third-party license texts and notices that accompany the software. Rebranding this README does not change ownership of third-party code, assets, or trademarks.
