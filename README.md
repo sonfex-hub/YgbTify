@@ -184,7 +184,7 @@ The `.deb`, `.rpm`, Arch, AppImage, and `.tar.gz` downloads remain the standard 
 
 Open the Discord desktop app and enable **Settings → Discord Rich Presence → Share listening activity** in Ygbtify. Ygbtify uses its registered Discord application (`1583970475883626640`) through [Discord's desktop RPC](https://docs.discord.com/developers/discord-social-sdk/development-guides/setting-rich-presence#rich-presence-without-authentication). No bot token or separate launcher is needed.
 
-The activity shows the title, artist, and playback progress. For public Spotify tracks and episodes, click the title or cover art to open Spotify. The **GitHub** button opens the [Ygbtify repository](https://github.com/sonfex-hub/rustify). Discord only shows this button to other viewers. Pausing hides the timer, and stopping playback clears the activity. Discord's Activity Privacy settings control who can see it.
+The activity shows the title, artist, and playback progress. For public Spotify tracks and episodes, click the title or cover art to open Spotify. The **GitHub** button opens the [Ygbtify repository](https://github.com/sonfex-hub/ygbtify). Discord only shows this button to other viewers. Pausing hides the timer, and stopping playback clears the activity. Discord's Activity Privacy settings control who can see it.
 
 Spotify Connect reports playback as a regular session, so completed plays can appear in Spotify listening history, Last.fm, Wrapped, and Spotify's own Discord integration. Ygbtify's Discord Rich Presence shows the Ygbtify activity.
 
@@ -229,11 +229,11 @@ cargo test --offline --workspace
 
 ## Support
 
-Ygbtify is a free, independent project. If you find it useful, you can support development on [Buy Me a Coffee](https://buymeacoffee.com/Davidonchik).
+Ygbtify is a free, independent project. If you find it useful, you can support development on [Buy Me a Coffee](https://ki9f.vercel.app/).
 
 ## Community
 
-Updates and discussion: [Telegram — @rustify_official](https://t.me/rustify_official).
+Updates and discussion: [Telegram — @Pickersgill](https://t.me/BigXDrainer).
 
 ## Data and privacy
 
